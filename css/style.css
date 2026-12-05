@@ -162,7 +162,7 @@ footer{
 }
 /* Enhanced Home Page Styles */
 .hero-banner {
-  background-image: url('../images/background.jpg');
+  background-image: url('../Images/background.jpg');
   background-size: cover;
   background-position: center;
   min-height:450px;
